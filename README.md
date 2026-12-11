@@ -92,3 +92,7 @@ To change the agenda or prompts for every new sprint, edit `templates.js`. To ch
 ## Status
 
 No automated tests yet. The flow was checked end to end with a Playwright script (facilitator, two teams, one at 400 px width, and the room screen): block push, timer sync, messages, help, done, mobile overflow. Ideas and backlog are in [CLAUDE.md](CLAUDE.md).
+
+## Privacy
+
+What stays on your device, what is sent and where: see the policy. Privacy policy: <https://accelerated-sprint.monco.io/privacy.html>
